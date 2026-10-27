@@ -2,6 +2,9 @@
 
 Peticion con fetch() a la API de OpenWeatherMap.
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eca1f5a6-578c-4daa-a915-fd59da4de841" />
+
+
 ## Explicación del código
 
 El código consta de dos funciones principales: `fetchDatosClima(ciudad)` y `mostrarDatosClima(data)`. Aquí está cómo funciona cada una:
